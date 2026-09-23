@@ -1,11 +1,11 @@
 - year: '2026'
   title: 'Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation'
-  url: https://doi.org/10.48550/arXiv.2606.03128
+  url: https://doi.org/10.1109/ICWS72778.2026.00118
   image: decoupledsc.png
   abstract: 'An efficient end-to-end smart contract security audit framework using lightweight open-source LLMs, decoupling detection, explanation, severity classification, and remediation via distillation and a Chain-of-Verification aggregation strategy.'
   authors: 'B. R. O. Putra, M. R. U. Saputra, Widyawan, & <strong>G. D. Putra</strong>'
   conference: 2026 IEEE International Conference on Web Services (<b>ICWS</b>).
-  badges: '<span class="pub-metric pub-metric--rank">CORE A</span> <a href="https://arxiv.org/abs/2606.03128" class="pub-link pub-link--arxiv" target="_blank" rel="noopener">arXiv</a>'
+  badges: '<span class="pub-metric pub-metric--accept">AR 19%</span> <span class="pub-metric pub-metric--rank">CORE A</span> <a href="https://doi.org/10.1109/ICWS72778.2026.00118" class="pub-link pub-link--ieee" target="_blank" rel="noopener">IEEE Xplore</a> <a href="https://arxiv.org/abs/2606.03128" class="pub-link pub-link--arxiv" target="_blank" rel="noopener">arXiv</a>'
 - year: '2025'
   title: 'FedPPA: Progressive Parameter Alignment for Personalized Federated Learning'
   url: https://doi.org/10.1109/Trustcom66490.2025.00214
