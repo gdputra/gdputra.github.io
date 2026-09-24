@@ -1,0 +1,56 @@
+/* Talks & slide decks page: thumbnail grid */
+
+.deck-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.5em;
+  margin: 1.5em 0;
+}
+
+.deck-card {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+    text-decoration: none;
+  }
+}
+
+.deck-card__media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-bottom: 1px solid $border-color;
+}
+
+.deck-card__body {
+  padding: 0.9em 1em 1.1em;
+}
+
+.deck-card__title {
+  margin: 0 0 0.25em;
+  font-size: 1.02em;
+  line-height: 1.35;
+}
+
+.deck-card__subtitle {
+  margin: 0 0 0.4em;
+  font-size: 0.88em;
+  color: #595959;
+}
+
+.deck-card__meta {
+  margin: 0;
+  font-size: 0.82em;
+  font-style: italic;
+  color: #767676;
+}

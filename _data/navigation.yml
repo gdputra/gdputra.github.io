@@ -6,6 +6,8 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "Talks"
+    url: /decks/
   - title: "Teaching"
     url: /teaching/
   - title: "Services"
