@@ -7,7 +7,8 @@ author_profile: true
 
 {% include base_path %}
 
-Please find the full list of my papers on [Google Scholar](https://scholar.google.com.au/citations?user=L_dr0dIAAAAJ&hl=en) and [DBLP](https://dblp.org/pid/243/7180.html).
+Please find the full list of my papers on [Google Scholar](https://scholar.google.com.au/citations?user=L_dr0dIAAAAJ&hl=en) and [DBLP](https://dblp.org/pid/243/7180.html). <br>
+<small>_The journal rank (Q1-Q4) and the conference rank (A\* - C) presented below are retrieved from [ScimagoJR](https://www.scimagojr.com/) and [CORE](http://portal.core.edu.au/conf-ranks/) respectively. Please consult the [ScimagoJR website](https://www.scimagojr.com/) and [CORE website](http://www.core.edu.au/conference-portal) for more detailed assessment methods._</small>
 
 ---
 
@@ -34,7 +35,3 @@ Please find the full list of my papers on [Google Scholar](https://scholar.googl
 </div>
 {% endfor %}
 </div>
-
----
-
-_The journal rank (Q4-Q1) and the conference rank (C-A\*) presented above are retrieved from [ScimagoJR](https://www.scimagojr.com/) and [CORE](http://portal.core.edu.au/conf-ranks/) respectively. Please consult the [ScimagoJR website](https://www.scimagojr.com/) and [CORE website](http://www.core.edu.au/conference-portal) for more detailed assessment methods._
