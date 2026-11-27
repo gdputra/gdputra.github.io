@@ -37,6 +37,7 @@ Please refer to my [Web of Science Profile](https://www.webofscience.com/wos/aut
   - Elsevier - Computers & Security (1)
   - Elsevier - Future Generation Computer Systems (1)
   - Elsevier - Blockchain: Research and Applications (1)
+  - Elsevier - Computer Science Review (1)
   - IEEE Transactions on Network and Service Managements (7)
   - IEEE Transactions on Vehicular Technology (4)
   - IEEE Computer Magazine (4)
